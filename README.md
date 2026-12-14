@@ -1,2 +1,2 @@
 # typescript_learning
-Study parts of the language with me!
+A repo of study material for typescript/javascript
