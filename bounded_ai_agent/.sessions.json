@@ -1,0 +1,123 @@
+{
+  "audit-1": {
+    "id": "audit-1",
+    "updatedAt": "2026-12-16T15:33:11.317Z",
+    "chatHistory": [
+      {
+        "role": "user",
+        "text": "Check the GitHub health of googleapis/js-genai and oven-sh/bun"
+      },
+      {
+        "role": "assistant",
+        "text": "Here are the GitHub health metrics for both repositories:\n\n### `googleapis/js-genai`\n- **Status:** Active (not archived)\n- **Last Pushed:** `2026-12-16T15:26:32Z`\n- **Stars:** 1,736\n- **Open Issues:** 199\n- **License:** Apache-2.0\n\n### `oven-sh/bun`\n- **Status:** Active (not archived)\n- **Last Pushed:** `2026-12-16T15:24:37Z`\n- **Stars:** 97,320\n- **Open Issues:** 4,181\n- **License:** `NOASSERTION` (GitHub could not automatically detect a single standard license)\n\nBoth repositories show recent push activity and are actively maintained."
+      },
+      {
+        "role": "user",
+        "text": "Which of those two has the Apache-2.0 license?"
+      },
+      {
+        "role": "assistant",
+        "text": "**`googleapis/js-genai`** has the `Apache-2.0` license. (`oven-sh/bun` reports `NOASSERTION` for its license on GitHub.)"
+      }
+    ],
+    "contextHistory": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Check the GitHub health of googleapis/js-genai and oven-sh/bun"
+          }
+        ]
+      },
+      {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "check_github_health",
+              "args": {
+                "repo": "googleapis/js-genai"
+              },
+              "id": "call_13046399954161646196"
+            },
+            "thoughtSignature": "EvYBCvMBAVjVB3sqo1TSpyRuA5wXoXRdaVyJUtuO5YtxKS7W6z+IEI5ayu0znEEhar9puntDVM1jgYm89bK42zasHckJ384e3bbivY+QV2jcer2qGOjyDNo+nYxeHm4eboqJVsk/i7WZwKqSZBJlNuCssLzmRky5fD8qp3byVu5sUmRHMB0qCxggCskOJU0p7VhQMiToGnjsEaVOGlVfwKjBtMdGCbzSbNUctsK0KJdqBtqdovACjDiFJz4GIBopNZkbWw2Ng5RGm6GKG7Y+Bd7/fF+Ppum7FC3DYxx0WdpYe52/WZ/hHh+QGBLYQ8PCET1gyhESrG4f"
+          },
+          {
+            "functionCall": {
+              "name": "check_github_health",
+              "args": {
+                "repo": "oven-sh/bun"
+              },
+              "id": "call_13046399954161644103"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_13046399954161646196",
+              "name": "check_github_health",
+              "response": {
+                "status": "ok",
+                "data": {
+                  "repo": "googleapis/js-genai",
+                  "archived": false,
+                  "pushed_at": "2026-12-16T15:26:32Z",
+                  "open_issues_count": 199,
+                  "stargazers_count": 1736,
+                  "license": "Apache-2.0"
+                }
+              }
+            }
+          },
+          {
+            "functionResponse": {
+              "id": "call_13046399954161644103",
+              "name": "check_github_health",
+              "response": {
+                "status": "ok",
+                "data": {
+                  "repo": "oven-sh/bun",
+                  "archived": false,
+                  "pushed_at": "2026-12-16T15:24:37Z",
+                  "open_issues_count": 4181,
+                  "stargazers_count": 97320,
+                  "license": "NOASSERTION"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "parts": [
+          {
+            "text": "Here are the GitHub health metrics for both repositories:\n\n### `googleapis/js-genai`\n- **Status:** Active (not archived)\n- **Last Pushed:** `2026-12-16T15:26:32Z`\n- **Stars:** 1,736\n- **Open Issues:** 199\n- **License:** Apache-2.0\n\n### `oven-sh/bun`\n- **Status:** Active (not archived)\n- **Last Pushed:** `2026-12-16T15:24:37Z`\n- **Stars:** 97,320\n- **Open Issues:** 4,181\n- **License:** `NOASSERTION` (GitHub could not automatically detect a single standard license)\n\nBoth repositories show recent push activity and are actively maintained.",
+            "thoughtSignature": "EpoCCpcCAVjVB3vn4gAHSxRmyOhysf2h3eMDp5vTTpPlim1L1SVwnhJ/s3YgVv8LbTkDhCNH2fkdZD3Y0kHi4hX88odjJv7bpsp7tv/etvVdRqyl2ycGn6YW/BzHD3kjXZ12PTtEn6z8byiE8SR21boppttTPL9K+oqEz9H4kuMwmLfYi43n296LE1seagYbc2hY+qrnzvtvS6gcrCviumh3SnTh+CCE5cFfSE5qin1nHrLqcUfi9nbauf4RxP7mqmlCNYoafKlrHEgCWXl9varBfGG0E9rwtQHRAOMPwnAw9mRTVbJnW6yxjD8LaeG05KNMgCEvykeT4Sx9Ez2vRcIOELH2qrFkjLyFAjcXl1iLlkebyuqsYFyoI8xW"
+          }
+        ],
+        "role": "model"
+      },
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Which of those two has the Apache-2.0 license?"
+          }
+        ]
+      },
+      {
+        "parts": [
+          {
+            "text": "**`googleapis/js-genai`** has the `Apache-2.0` license. (`oven-sh/bun` reports `NOASSERTION` for its license on GitHub.)",
+            "thoughtSignature": "Es8CCswCAVjVB3ut4c/Eack0F0Kokk5IqXIG/QvakeVhWvIGDSlJVpv6gO1UVZfwBWenGx3DtoO+bhmzXSCwrV0h85/Qc2RXSTOusTTDqmvJYJ0xAUX+bsnG0E1JXhvxSMTA+UFnc7qnYHS0DaoCi6VtpqMmUFfmbpWK0YxhIfHiNee63ZW62JEczmU6iIRU2pmLyvCsqTuUJFVPGNygeM+z+9VvhH6P+wMHdlaRaUBJoCVf6i75m2wGojv7tGqO3rF0ItKf8JGhUA2wRjQUs1UBsk4GwBQRp/Um8d+2cuCl3gy8m88w8DjjKYDOp6qA6GzdWB1AtcioRjr5T6vgCBVJJciTGu7C5Qu/yEjysjVKI9YApfi2nhR299r5unvxFDmll9XzEDBmSgrViEguN8nZlPi/PC4w5X4N4CBFvYU3wKW93rE9kLVuYQPkK6AkJ3Q="
+          }
+        ],
+        "role": "model"
+      }
+    ]
+  }
+}
